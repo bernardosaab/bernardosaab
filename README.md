@@ -1,4 +1,4 @@
-<a href="https://www.saabai.uk"><img src="banner.svg" width="100%" alt="Bernardo Saab, Lead AI Engineer. The model proposes. The harness decides."></a>
+<a href="https://www.saabai.uk"><img src="banner.svg" width="100%" alt="Bernardo Azevedo, Lead AI Engineer. The model proposes. The harness decides."></a>
 
 I build LLM and agent systems for places where a wrong answer has consequences. I have spent around 15 years in data and machine learning, across financial services, healthcare and the public sector, and the last three on production LLM and agent systems.
 
