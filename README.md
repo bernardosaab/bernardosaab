@@ -22,4 +22,8 @@ To test your own agents, start with [**Assayer**](https://github.com/bernardosaa
 - **Fail closed.** No valid approval, no write.
 - **Publish the limits with the numbers.**
 
+### Course
+
+[**Production AI in regulated industries**](https://www.saabai.uk/course/) is a self-paced course for engineers taking LLM and agent systems from prototype to production. It is in development, and the waitlist is open.
+
 [Case studies](https://www.saabai.uk/projects) · [LinkedIn](https://www.linkedin.com/in/bernardo-s-m-azevedo) · [Contact](https://www.saabai.uk/contact)
